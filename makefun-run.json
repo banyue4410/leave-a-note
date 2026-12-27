@@ -1,0 +1,8 @@
+{
+  "bounty": "https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772",
+  "title": "Leave a Note That Works for an AI With No Memory",
+  "repo": "https://github.com/banyue4410/leave-a-note",
+  "entrypoint": "main.ts",
+  "transcripts": ["transcript.md"],
+  "summary": "Half-written candle shop opening checklist plus a handover note recording rejected words, pricing rule, returns phrasing, and required ending."
+}
